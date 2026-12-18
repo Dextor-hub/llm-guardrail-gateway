@@ -1,0 +1,24 @@
+{
+  "_comment": "Demo keys only. Copy to teams.json (gitignored) for real keys. Prices are USD per million tokens; usd_to_inr is an assumed rate, update it.",
+  "usd_to_inr": 85.0,
+  "cache_ttl_sec": 3600,
+  "teams": [
+    {"name": "payments", "api_key": "gw-payments-demo", "monthly_budget_inr": 500, "rate_per_min": 600, "burst": 50},
+    {"name": "lending", "api_key": "gw-lending-demo", "monthly_budget_inr": 200, "rate_per_min": 600, "burst": 50},
+    {"name": "support", "api_key": "gw-support-demo", "monthly_budget_inr": 100, "rate_per_min": 300, "burst": 20},
+    {"name": "intern-sandbox", "api_key": "gw-intern-demo", "monthly_budget_inr": 0.5, "rate_per_min": 30, "burst": 5,
+     "allowed_models": ["mock-1", "mock-flaky"]}
+  ],
+  "models": {
+    "mock-1": {"provider": "mock", "usd_in_per_mtok": 1.0, "usd_out_per_mtok": 4.0},
+    "mock-flaky": {"provider": "mock", "usd_in_per_mtok": 1.0, "usd_out_per_mtok": 4.0, "fail_rate": 0.5,
+                   "fallback": ["mock-1"]},
+    "mock-remote": {"provider": "openai_compat", "base_url": "$MOCK_REMOTE_URL", "upstream_model": "mock-1",
+                    "requires_env": "MOCK_REMOTE_URL", "usd_in_per_mtok": 1.0, "usd_out_per_mtok": 4.0},
+    "claude-opus-5-5": {"provider": "anthropic", "upstream_model": "claude-opus-5-5", "requires_env": "ANTHROPIC_API_KEY",
+                        "usd_in_per_mtok": 4.0, "usd_out_per_mtok": 20.0, "fallback": ["local-llm", "mock-1"]},
+    "local-llm": {"provider": "openai_compat", "base_url": "$OPENAI_COMPAT_BASE_URL", "upstream_model": "$OPENAI_COMPAT_MODEL",
+                  "requires_env": "OPENAI_COMPAT_BASE_URL", "usd_in_per_mtok": 0.0, "usd_out_per_mtok": 0.0,
+                  "fallback": ["mock-1"]}
+  }
+}

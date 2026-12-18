@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest>=8
+fakeredis[lua]>=2.20
+matplotlib>=3.8
