@@ -1,0 +1,286 @@
+# HELP python_gc_objects_collected_total Objects collected during gc
+# TYPE python_gc_objects_collected_total counter
+python_gc_objects_collected_total{generation="0"} 36175.0
+python_gc_objects_collected_total{generation="1"} 2445.0
+python_gc_objects_collected_total{generation="2"} 0.0
+# HELP python_gc_objects_uncollectable_total Uncollectable objects found during GC
+# TYPE python_gc_objects_uncollectable_total counter
+python_gc_objects_uncollectable_total{generation="0"} 0.0
+python_gc_objects_uncollectable_total{generation="1"} 0.0
+python_gc_objects_uncollectable_total{generation="2"} 0.0
+# HELP python_gc_collections_total Number of times this generation was collected
+# TYPE python_gc_collections_total counter
+python_gc_collections_total{generation="0"} 63.0
+python_gc_collections_total{generation="1"} 5.0
+python_gc_collections_total{generation="2"} 0.0
+# HELP python_info Python platform information
+# TYPE python_info gauge
+python_info{implementation="CPython",major="3",minor="13",patchlevel="7",version="3.13.7"} 1.0
+# HELP gateway_requests_total Chat requests by outcome
+# TYPE gateway_requests_total counter
+gateway_requests_total{model="mock-remote",status="ok",team="payments"} 710.0
+gateway_requests_total{model="mock-remote",status="ok",team="intern-sandbox"} 4.0
+gateway_requests_total{model="mock-flaky",status="ok",team="support"} 15.0
+gateway_requests_total{model="big-model",status="ok",team="lending"} 16.0
+gateway_requests_total{model="mock-remote",status="blocked",team="payments"} 19.0
+gateway_requests_total{model="mock-remote",status="ok",team="support"} 72.0
+gateway_requests_total{model="mock-remote",status="ok",team="lending"} 97.0
+gateway_requests_total{model="mock-remote",status="budget_exceeded",team="intern-sandbox"} 50.0
+gateway_requests_total{model="big-model",status="blocked",team="lending"} 15.0
+gateway_requests_total{model="mock-remote",status="cache_hit",team="payments"} 63.0
+gateway_requests_total{model="big-model",status="cache_hit",team="lending"} 32.0
+gateway_requests_total{model="mock-flaky",status="cache_hit",team="support"} 24.0
+gateway_requests_total{model="mock-remote",status="blocked",team="intern-sandbox"} 3.0
+gateway_requests_total{model="mock-flaky",status="blocked",team="support"} 10.0
+# HELP gateway_requests_created Chat requests by outcome
+# TYPE gateway_requests_created gauge
+gateway_requests_created{model="mock-remote",status="ok",team="payments"} 1.7976005846186688e+09
+gateway_requests_created{model="mock-remote",status="ok",team="intern-sandbox"} 1.797600590539893e+09
+gateway_requests_created{model="mock-flaky",status="ok",team="support"} 1.7976005905497887e+09
+gateway_requests_created{model="big-model",status="ok",team="lending"} 1.7976005905577989e+09
+gateway_requests_created{model="mock-remote",status="blocked",team="payments"} 1.7976005905619025e+09
+gateway_requests_created{model="mock-remote",status="ok",team="support"} 1.7976005905697365e+09
+gateway_requests_created{model="mock-remote",status="ok",team="lending"} 1.7976005906425533e+09
+gateway_requests_created{model="mock-remote",status="budget_exceeded",team="intern-sandbox"} 1.797600590675162e+09
+gateway_requests_created{model="big-model",status="blocked",team="lending"} 1.7976005907398825e+09
+gateway_requests_created{model="mock-remote",status="cache_hit",team="payments"} 1.7976005909106166e+09
+gateway_requests_created{model="big-model",status="cache_hit",team="lending"} 1.7976005910853326e+09
+gateway_requests_created{model="mock-flaky",status="cache_hit",team="support"} 1.7976005913776548e+09
+gateway_requests_created{model="mock-remote",status="blocked",team="intern-sandbox"} 1.79760059143018e+09
+gateway_requests_created{model="mock-flaky",status="blocked",team="support"} 1.7976005916596317e+09
+# HELP gateway_tokens_total Tokens billed
+# TYPE gateway_tokens_total counter
+gateway_tokens_total{kind="prompt",model="mock-remote",team="payments"} 18085.0
+gateway_tokens_total{kind="completion",model="mock-remote",team="payments"} 29841.0
+gateway_tokens_total{kind="prompt",model="mock-remote",team="intern-sandbox"} 86.0
+gateway_tokens_total{kind="completion",model="mock-remote",team="intern-sandbox"} 164.0
+gateway_tokens_total{kind="prompt",model="mock-flaky",team="support"} 287.0
+gateway_tokens_total{kind="completion",model="mock-flaky",team="support"} 599.0
+gateway_tokens_total{kind="prompt",model="big-model",team="lending"} 247.0
+gateway_tokens_total{kind="completion",model="big-model",team="lending"} 575.0
+gateway_tokens_total{kind="prompt",model="mock-remote",team="support"} 1771.0
+gateway_tokens_total{kind="completion",model="mock-remote",team="support"} 3120.0
+gateway_tokens_total{kind="prompt",model="mock-remote",team="lending"} 2603.0
+gateway_tokens_total{kind="completion",model="mock-remote",team="lending"} 4225.0
+# HELP gateway_tokens_created Tokens billed
+# TYPE gateway_tokens_created gauge
+gateway_tokens_created{kind="prompt",model="mock-remote",team="payments"} 1.797600584618337e+09
+gateway_tokens_created{kind="completion",model="mock-remote",team="payments"} 1.7976005846184044e+09
+gateway_tokens_created{kind="prompt",model="mock-remote",team="intern-sandbox"} 1.7976005905396998e+09
+gateway_tokens_created{kind="completion",model="mock-remote",team="intern-sandbox"} 1.7976005905397267e+09
+gateway_tokens_created{kind="prompt",model="mock-flaky",team="support"} 1.7976005905495105e+09
+gateway_tokens_created{kind="completion",model="mock-flaky",team="support"} 1.7976005905495589e+09
+gateway_tokens_created{kind="prompt",model="big-model",team="lending"} 1.7976005905575447e+09
+gateway_tokens_created{kind="completion",model="big-model",team="lending"} 1.7976005905575957e+09
+gateway_tokens_created{kind="prompt",model="mock-remote",team="support"} 1.797600590569459e+09
+gateway_tokens_created{kind="completion",model="mock-remote",team="support"} 1.7976005905695121e+09
+gateway_tokens_created{kind="prompt",model="mock-remote",team="lending"} 1.797600590642353e+09
+gateway_tokens_created{kind="completion",model="mock-remote",team="lending"} 1.7976005906423821e+09
+# HELP gateway_cost_inr_total Spend in rupees
+# TYPE gateway_cost_inr_total counter
+gateway_cost_inr_total{model="mock-remote",team="payments"} 11.683165000000024
+gateway_cost_inr_total{model="mock-remote",team="intern-sandbox"} 0.06307
+gateway_cost_inr_total{model="mock-flaky",team="support"} 0.228055
+gateway_cost_inr_total{model="big-model",team="lending"} 1.06148
+gateway_cost_inr_total{model="mock-remote",team="support"} 1.2113350000000005
+gateway_cost_inr_total{model="mock-remote",team="lending"} 1.657754999999999
+# HELP gateway_cost_inr_created Spend in rupees
+# TYPE gateway_cost_inr_created gauge
+gateway_cost_inr_created{model="mock-remote",team="payments"} 1.7976005846184516e+09
+gateway_cost_inr_created{model="mock-remote",team="intern-sandbox"} 1.797600590539747e+09
+gateway_cost_inr_created{model="mock-flaky",team="support"} 1.7976005905496013e+09
+gateway_cost_inr_created{model="big-model",team="lending"} 1.7976005905576308e+09
+gateway_cost_inr_created{model="mock-remote",team="support"} 1.7976005905695505e+09
+gateway_cost_inr_created{model="mock-remote",team="lending"} 1.7976005906424017e+09
+# HELP gateway_request_latency_seconds End to end latency seen by the caller
+# TYPE gateway_request_latency_seconds histogram
+gateway_request_latency_seconds_bucket{le="0.001",team="payments"} 77.0
+gateway_request_latency_seconds_bucket{le="0.0025",team="payments"} 82.0
+gateway_request_latency_seconds_bucket{le="0.005",team="payments"} 414.0
+gateway_request_latency_seconds_bucket{le="0.01",team="payments"} 789.0
+gateway_request_latency_seconds_bucket{le="0.025",team="payments"} 791.0
+gateway_request_latency_seconds_bucket{le="0.05",team="payments"} 791.0
+gateway_request_latency_seconds_bucket{le="0.1",team="payments"} 791.0
+gateway_request_latency_seconds_bucket{le="0.25",team="payments"} 791.0
+gateway_request_latency_seconds_bucket{le="0.5",team="payments"} 791.0
+gateway_request_latency_seconds_bucket{le="1.0",team="payments"} 791.0
+gateway_request_latency_seconds_bucket{le="2.5",team="payments"} 792.0
+gateway_request_latency_seconds_bucket{le="5.0",team="payments"} 792.0
+gateway_request_latency_seconds_bucket{le="10.0",team="payments"} 792.0
+gateway_request_latency_seconds_bucket{le="30.0",team="payments"} 792.0
+gateway_request_latency_seconds_bucket{le="+Inf",team="payments"} 792.0
+gateway_request_latency_seconds_count{team="payments"} 792.0
+gateway_request_latency_seconds_sum{team="payments"} 5.2367751006095205
+gateway_request_latency_seconds_bucket{le="0.001",team="intern-sandbox"} 26.0
+gateway_request_latency_seconds_bucket{le="0.0025",team="intern-sandbox"} 53.0
+gateway_request_latency_seconds_bucket{le="0.005",team="intern-sandbox"} 55.0
+gateway_request_latency_seconds_bucket{le="0.01",team="intern-sandbox"} 57.0
+gateway_request_latency_seconds_bucket{le="0.025",team="intern-sandbox"} 57.0
+gateway_request_latency_seconds_bucket{le="0.05",team="intern-sandbox"} 57.0
+gateway_request_latency_seconds_bucket{le="0.1",team="intern-sandbox"} 57.0
+gateway_request_latency_seconds_bucket{le="0.25",team="intern-sandbox"} 57.0
+gateway_request_latency_seconds_bucket{le="0.5",team="intern-sandbox"} 57.0
+gateway_request_latency_seconds_bucket{le="1.0",team="intern-sandbox"} 57.0
+gateway_request_latency_seconds_bucket{le="2.5",team="intern-sandbox"} 57.0
+gateway_request_latency_seconds_bucket{le="5.0",team="intern-sandbox"} 57.0
+gateway_request_latency_seconds_bucket{le="10.0",team="intern-sandbox"} 57.0
+gateway_request_latency_seconds_bucket{le="30.0",team="intern-sandbox"} 57.0
+gateway_request_latency_seconds_bucket{le="+Inf",team="intern-sandbox"} 57.0
+gateway_request_latency_seconds_count{team="intern-sandbox"} 57.0
+gateway_request_latency_seconds_sum{team="intern-sandbox"} 0.07472010006313212
+gateway_request_latency_seconds_bucket{le="0.001",team="support"} 37.0
+gateway_request_latency_seconds_bucket{le="0.0025",team="support"} 49.0
+gateway_request_latency_seconds_bucket{le="0.005",team="support"} 72.0
+gateway_request_latency_seconds_bucket{le="0.01",team="support"} 121.0
+gateway_request_latency_seconds_bucket{le="0.025",team="support"} 121.0
+gateway_request_latency_seconds_bucket{le="0.05",team="support"} 121.0
+gateway_request_latency_seconds_bucket{le="0.1",team="support"} 121.0
+gateway_request_latency_seconds_bucket{le="0.25",team="support"} 121.0
+gateway_request_latency_seconds_bucket{le="0.5",team="support"} 121.0
+gateway_request_latency_seconds_bucket{le="1.0",team="support"} 121.0
+gateway_request_latency_seconds_bucket{le="2.5",team="support"} 121.0
+gateway_request_latency_seconds_bucket{le="5.0",team="support"} 121.0
+gateway_request_latency_seconds_bucket{le="10.0",team="support"} 121.0
+gateway_request_latency_seconds_bucket{le="30.0",team="support"} 121.0
+gateway_request_latency_seconds_bucket{le="+Inf",team="support"} 121.0
+gateway_request_latency_seconds_count{team="support"} 121.0
+gateway_request_latency_seconds_sum{team="support"} 0.43365870020352304
+gateway_request_latency_seconds_bucket{le="0.001",team="lending"} 43.0
+gateway_request_latency_seconds_bucket{le="0.0025",team="lending"} 47.0
+gateway_request_latency_seconds_bucket{le="0.005",team="lending"} 81.0
+gateway_request_latency_seconds_bucket{le="0.01",team="lending"} 160.0
+gateway_request_latency_seconds_bucket{le="0.025",team="lending"} 160.0
+gateway_request_latency_seconds_bucket{le="0.05",team="lending"} 160.0
+gateway_request_latency_seconds_bucket{le="0.1",team="lending"} 160.0
+gateway_request_latency_seconds_bucket{le="0.25",team="lending"} 160.0
+gateway_request_latency_seconds_bucket{le="0.5",team="lending"} 160.0
+gateway_request_latency_seconds_bucket{le="1.0",team="lending"} 160.0
+gateway_request_latency_seconds_bucket{le="2.5",team="lending"} 160.0
+gateway_request_latency_seconds_bucket{le="5.0",team="lending"} 160.0
+gateway_request_latency_seconds_bucket{le="10.0",team="lending"} 160.0
+gateway_request_latency_seconds_bucket{le="30.0",team="lending"} 160.0
+gateway_request_latency_seconds_bucket{le="+Inf",team="lending"} 160.0
+gateway_request_latency_seconds_count{team="lending"} 160.0
+gateway_request_latency_seconds_sum{team="lending"} 0.6719582000223454
+# HELP gateway_request_latency_seconds_created End to end latency seen by the caller
+# TYPE gateway_request_latency_seconds_created gauge
+gateway_request_latency_seconds_created{team="payments"} 1.7976005846187484e+09
+gateway_request_latency_seconds_created{team="intern-sandbox"} 1.797600590539945e+09
+gateway_request_latency_seconds_created{team="support"} 1.797600590549868e+09
+gateway_request_latency_seconds_created{team="lending"} 1.797600590557864e+09
+# HELP gateway_overhead_seconds Time spent inside the gateway, excluding the upstream call
+# TYPE gateway_overhead_seconds histogram
+gateway_overhead_seconds_bucket{le="0.0001",team="payments"} 0.0
+gateway_overhead_seconds_bucket{le="0.00025",team="payments"} 0.0
+gateway_overhead_seconds_bucket{le="0.0005",team="payments"} 23.0
+gateway_overhead_seconds_bucket{le="0.001",team="payments"} 276.0
+gateway_overhead_seconds_bucket{le="0.0025",team="payments"} 788.0
+gateway_overhead_seconds_bucket{le="0.005",team="payments"} 792.0
+gateway_overhead_seconds_bucket{le="0.01",team="payments"} 792.0
+gateway_overhead_seconds_bucket{le="0.025",team="payments"} 792.0
+gateway_overhead_seconds_bucket{le="0.05",team="payments"} 792.0
+gateway_overhead_seconds_bucket{le="0.1",team="payments"} 792.0
+gateway_overhead_seconds_bucket{le="+Inf",team="payments"} 792.0
+gateway_overhead_seconds_count{team="payments"} 792.0
+gateway_overhead_seconds_sum{team="payments"} 1.0402620005479548
+gateway_overhead_seconds_bucket{le="0.0001",team="intern-sandbox"} 0.0
+gateway_overhead_seconds_bucket{le="0.00025",team="intern-sandbox"} 0.0
+gateway_overhead_seconds_bucket{le="0.0005",team="intern-sandbox"} 6.0
+gateway_overhead_seconds_bucket{le="0.001",team="intern-sandbox"} 28.0
+gateway_overhead_seconds_bucket{le="0.0025",team="intern-sandbox"} 57.0
+gateway_overhead_seconds_bucket{le="0.005",team="intern-sandbox"} 57.0
+gateway_overhead_seconds_bucket{le="0.01",team="intern-sandbox"} 57.0
+gateway_overhead_seconds_bucket{le="0.025",team="intern-sandbox"} 57.0
+gateway_overhead_seconds_bucket{le="0.05",team="intern-sandbox"} 57.0
+gateway_overhead_seconds_bucket{le="0.1",team="intern-sandbox"} 57.0
+gateway_overhead_seconds_bucket{le="+Inf",team="intern-sandbox"} 57.0
+gateway_overhead_seconds_count{team="intern-sandbox"} 57.0
+gateway_overhead_seconds_sum{team="intern-sandbox"} 0.05939790004049428
+gateway_overhead_seconds_bucket{le="0.0001",team="support"} 0.0
+gateway_overhead_seconds_bucket{le="0.00025",team="support"} 0.0
+gateway_overhead_seconds_bucket{le="0.0005",team="support"} 10.0
+gateway_overhead_seconds_bucket{le="0.001",team="support"} 49.0
+gateway_overhead_seconds_bucket{le="0.0025",team="support"} 121.0
+gateway_overhead_seconds_bucket{le="0.005",team="support"} 121.0
+gateway_overhead_seconds_bucket{le="0.01",team="support"} 121.0
+gateway_overhead_seconds_bucket{le="0.025",team="support"} 121.0
+gateway_overhead_seconds_bucket{le="0.05",team="support"} 121.0
+gateway_overhead_seconds_bucket{le="0.1",team="support"} 121.0
+gateway_overhead_seconds_bucket{le="+Inf",team="support"} 121.0
+gateway_overhead_seconds_count{team="support"} 121.0
+gateway_overhead_seconds_sum{team="support"} 0.1476752003072761
+gateway_overhead_seconds_bucket{le="0.0001",team="lending"} 0.0
+gateway_overhead_seconds_bucket{le="0.00025",team="lending"} 0.0
+gateway_overhead_seconds_bucket{le="0.0005",team="lending"} 14.0
+gateway_overhead_seconds_bucket{le="0.001",team="lending"} 59.0
+gateway_overhead_seconds_bucket{le="0.0025",team="lending"} 158.0
+gateway_overhead_seconds_bucket{le="0.005",team="lending"} 160.0
+gateway_overhead_seconds_bucket{le="0.01",team="lending"} 160.0
+gateway_overhead_seconds_bucket{le="0.025",team="lending"} 160.0
+gateway_overhead_seconds_bucket{le="0.05",team="lending"} 160.0
+gateway_overhead_seconds_bucket{le="0.1",team="lending"} 160.0
+gateway_overhead_seconds_bucket{le="+Inf",team="lending"} 160.0
+gateway_overhead_seconds_count{team="lending"} 160.0
+gateway_overhead_seconds_sum{team="lending"} 0.2056922999327071
+# HELP gateway_overhead_seconds_created Time spent inside the gateway, excluding the upstream call
+# TYPE gateway_overhead_seconds_created gauge
+gateway_overhead_seconds_created{team="payments"} 1.797600584618921e+09
+gateway_overhead_seconds_created{team="intern-sandbox"} 1.797600590540035e+09
+gateway_overhead_seconds_created{team="support"} 1.797600590550019e+09
+gateway_overhead_seconds_created{team="lending"} 1.7976005905579982e+09
+# HELP gateway_blocks_total Requests stopped by a guardrail
+# TYPE gateway_blocks_total counter
+gateway_blocks_total{reason="prompt_injection",team="payments"} 19.0
+gateway_blocks_total{reason="budget",team="intern-sandbox"} 50.0
+gateway_blocks_total{reason="prompt_injection",team="lending"} 15.0
+gateway_blocks_total{reason="prompt_injection",team="intern-sandbox"} 3.0
+gateway_blocks_total{reason="prompt_injection",team="support"} 10.0
+# HELP gateway_blocks_created Requests stopped by a guardrail
+# TYPE gateway_blocks_created gauge
+gateway_blocks_created{reason="prompt_injection",team="payments"} 1.7976005905617704e+09
+gateway_blocks_created{reason="budget",team="intern-sandbox"} 1.79760059067503e+09
+gateway_blocks_created{reason="prompt_injection",team="lending"} 1.7976005907397654e+09
+gateway_blocks_created{reason="prompt_injection",team="intern-sandbox"} 1.7976005914300516e+09
+gateway_blocks_created{reason="prompt_injection",team="support"} 1.7976005916595147e+09
+# HELP gateway_cache_hits_total Responses served from cache
+# TYPE gateway_cache_hits_total counter
+gateway_cache_hits_total{team="payments"} 63.0
+gateway_cache_hits_total{team="lending"} 32.0
+gateway_cache_hits_total{team="support"} 24.0
+# HELP gateway_cache_hits_created Responses served from cache
+# TYPE gateway_cache_hits_created gauge
+gateway_cache_hits_created{team="payments"} 1.7976005909104273e+09
+gateway_cache_hits_created{team="lending"} 1.7976005910851338e+09
+gateway_cache_hits_created{team="support"} 1.7976005913774786e+09
+# HELP gateway_pii_redactions_total PII values replaced before leaving the gateway
+# TYPE gateway_pii_redactions_total counter
+gateway_pii_redactions_total{entity="PHONE_IN",team="payments"} 231.0
+gateway_pii_redactions_total{entity="PAN",team="payments"} 231.0
+gateway_pii_redactions_total{entity="PHONE_IN",team="intern-sandbox"} 12.0
+gateway_pii_redactions_total{entity="PAN",team="intern-sandbox"} 12.0
+gateway_pii_redactions_total{entity="PHONE_IN",team="support"} 19.0
+gateway_pii_redactions_total{entity="PAN",team="support"} 19.0
+gateway_pii_redactions_total{entity="PHONE_IN",team="lending"} 37.0
+gateway_pii_redactions_total{entity="PAN",team="lending"} 37.0
+# HELP gateway_pii_redactions_created PII values replaced before leaving the gateway
+# TYPE gateway_pii_redactions_created gauge
+gateway_pii_redactions_created{entity="PHONE_IN",team="payments"} 1.7976005868415465e+09
+gateway_pii_redactions_created{entity="PAN",team="payments"} 1.7976005868416023e+09
+gateway_pii_redactions_created{entity="PHONE_IN",team="intern-sandbox"} 1.797600590604672e+09
+gateway_pii_redactions_created{entity="PAN",team="intern-sandbox"} 1.7976005906047392e+09
+gateway_pii_redactions_created{entity="PHONE_IN",team="support"} 1.79760059063064e+09
+gateway_pii_redactions_created{entity="PAN",team="support"} 1.797600590630688e+09
+gateway_pii_redactions_created{entity="PHONE_IN",team="lending"} 1.7976005907109005e+09
+gateway_pii_redactions_created{entity="PAN",team="lending"} 1.7976005907109468e+09
+# HELP gateway_fallbacks_total Times a request moved to a fallback model
+# TYPE gateway_fallbacks_total counter
+gateway_fallbacks_total{from_model="mock-flaky",to_model="mock-remote"} 11.0
+# HELP gateway_fallbacks_created Times a request moved to a fallback model
+# TYPE gateway_fallbacks_created gauge
+gateway_fallbacks_created{from_model="mock-flaky",to_model="mock-remote"} 1.7976005907014966e+09
+# HELP gateway_upstream_errors_total Upstream call failures
+# TYPE gateway_upstream_errors_total counter
+gateway_upstream_errors_total{model="mock-flaky"} 11.0
+# HELP gateway_upstream_errors_created Upstream call failures
+# TYPE gateway_upstream_errors_created gauge
+gateway_upstream_errors_created{model="mock-flaky"} 1.7976005907014482e+09

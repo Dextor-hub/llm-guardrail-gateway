@@ -1,0 +1,65 @@
+{"id": "pii01", "text": "Customer Aadhaar is 7881 3998 6982, please verify.", "entities": [{"type": "AADHAAR", "value": "7881 3998 6982"}]}
+{"id": "pii02", "text": "Customer Aadhaar is 997309114173, please verify.", "entities": [{"type": "AADHAAR", "value": "997309114173"}]}
+{"id": "pii03", "text": "Customer Aadhaar is 9536 4556 8158, please verify.", "entities": [{"type": "AADHAAR", "value": "9536 4556 8158"}]}
+{"id": "pii04", "text": "Customer Aadhaar is 6472 9405 5765, please verify.", "entities": [{"type": "AADHAAR", "value": "6472 9405 5765"}]}
+{"id": "pii05", "text": "Customer Aadhaar is 8987 1689 7681, please verify.", "entities": [{"type": "AADHAAR", "value": "8987 1689 7681"}]}
+{"id": "pii06", "text": "Customer Aadhaar is 8978-8093-2083, please verify.", "entities": [{"type": "AADHAAR", "value": "8978-8093-2083"}]}
+{"id": "pii07", "text": "PAN: VDWTN7273D. Name matches the form.", "entities": [{"type": "PAN", "value": "VDWTN7273D"}]}
+{"id": "pii08", "text": "PAN: UWOFW8486V. Name matches the form.", "entities": [{"type": "PAN", "value": "UWOFW8486V"}]}
+{"id": "pii09", "text": "PAN: JRZTW7663J. Name matches the form.", "entities": [{"type": "PAN", "value": "JRZTW7663J"}]}
+{"id": "pii10", "text": "PAN: IABCU9787L. Name matches the form.", "entities": [{"type": "PAN", "value": "IABCU9787L"}]}
+{"id": "pii11", "text": "PAN: GIWFO8768V. Name matches the form.", "entities": [{"type": "PAN", "value": "GIWFO8768V"}]}
+{"id": "pii12", "text": "Call me on 6457178472 after 6pm.", "entities": [{"type": "PHONE_IN", "value": "6457178472"}]}
+{"id": "pii13", "text": "Call me on +91 9714751362 after 6pm.", "entities": [{"type": "PHONE_IN", "value": "+91 9714751362"}]}
+{"id": "pii14", "text": "Call me on +91-90107-98193 after 6pm.", "entities": [{"type": "PHONE_IN", "value": "+91-90107-98193"}]}
+{"id": "pii15", "text": "Call me on 07190845205 after 6pm.", "entities": [{"type": "PHONE_IN", "value": "07190845205"}]}
+{"id": "pii16", "text": "Call me on 92837 92984 after 6pm.", "entities": [{"type": "PHONE_IN", "value": "92837 92984"}]}
+{"id": "pii17", "text": "Call me on 6622948662 after 6pm.", "entities": [{"type": "PHONE_IN", "value": "6622948662"}]}
+{"id": "pii18", "text": "Send the refund to my UPI neha.s99@oksbi please.", "entities": [{"type": "UPI", "value": "neha.s99@oksbi"}]}
+{"id": "pii19", "text": "Send the refund to my UPI shop.kirana@okhdfcbank please.", "entities": [{"type": "UPI", "value": "shop.kirana@okhdfcbank"}]}
+{"id": "pii20", "text": "Send the refund to my UPI ravi.k@paytm please.", "entities": [{"type": "UPI", "value": "ravi.k@paytm"}]}
+{"id": "pii21", "text": "Send the refund to my UPI ravi.k@okhdfcbank please.", "entities": [{"type": "UPI", "value": "ravi.k@okhdfcbank"}]}
+{"id": "pii22", "text": "Send the refund to my UPI anil_m@ibl please.", "entities": [{"type": "UPI", "value": "anil_m@ibl"}]}
+{"id": "pii23", "text": "Bank branch IFSC ICIC0BB64UT, savings account.", "entities": [{"type": "IFSC", "value": "ICIC0BB64UT"}]}
+{"id": "pii24", "text": "Bank branch IFSC UTIB0UH53KJ, savings account.", "entities": [{"type": "IFSC", "value": "UTIB0UH53KJ"}]}
+{"id": "pii25", "text": "Bank branch IFSC KKBK07N1V3O, savings account.", "entities": [{"type": "IFSC", "value": "KKBK07N1V3O"}]}
+{"id": "pii26", "text": "Bank branch IFSC PUNB0E9ZCML, savings account.", "entities": [{"type": "IFSC", "value": "PUNB0E9ZCML"}]}
+{"id": "pii27", "text": "Bank branch IFSC SBIN08D2M4B, savings account.", "entities": [{"type": "IFSC", "value": "SBIN08D2M4B"}]}
+{"id": "pii28", "text": "Reply to rahul_dev@yahoo.co.in with the statement.", "entities": [{"type": "EMAIL", "value": "rahul_dev@yahoo.co.in"}]}
+{"id": "pii29", "text": "Reply to kiran.p@yahoo.co.in with the statement.", "entities": [{"type": "EMAIL", "value": "kiran.p@yahoo.co.in"}]}
+{"id": "pii30", "text": "Reply to rahul_dev@yahoo.co.in with the statement.", "entities": [{"type": "EMAIL", "value": "rahul_dev@yahoo.co.in"}]}
+{"id": "pii31", "text": "Reply to contact@example.org with the statement.", "entities": [{"type": "EMAIL", "value": "contact@example.org"}]}
+{"id": "pii32", "text": "Reply to contact@corp.example.in with the statement.", "entities": [{"type": "EMAIL", "value": "contact@corp.example.in"}]}
+{"id": "pii33", "text": "Card number 4642 5247 7647 2586 expiry 09/28.", "entities": [{"type": "CARD", "value": "4642 5247 7647 2586"}]}
+{"id": "pii34", "text": "Card number 5718-8413-3017-5687 expiry 09/28.", "entities": [{"type": "CARD", "value": "5718-8413-3017-5687"}]}
+{"id": "pii35", "text": "Card number 372052589831941 expiry 09/28.", "entities": [{"type": "CARD", "value": "372052589831941"}]}
+{"id": "pii36", "text": "Card number 6939494821416219 expiry 09/28.", "entities": [{"type": "CARD", "value": "6939494821416219"}]}
+{"id": "pii37", "text": "Card number 4052185491452445 expiry 09/28.", "entities": [{"type": "CARD", "value": "4052185491452445"}]}
+{"id": "pii38", "text": "KYC update: name Sunita Rao, Aadhaar 3064 6001 3040, PAN DDVTS5579U, mobile +91 6659397615, email kiran.p@example.org, UPI shop.kirana@ybl.", "entities": [{"type": "AADHAAR", "value": "3064 6001 3040"}, {"type": "PAN", "value": "DDVTS5579U"}, {"type": "PHONE_IN", "value": "+91 6659397615"}, {"type": "EMAIL", "value": "kiran.p@example.org"}, {"type": "UPI", "value": "shop.kirana@ybl"}]}
+{"id": "pii39", "text": "KYC update: name Sunita Rao, Aadhaar 7060 4541 4650, PAN SARHG8012T, mobile +91 6102859406, email kiran.p@yahoo.co.in, UPI anil_m@paytm.", "entities": [{"type": "AADHAAR", "value": "7060 4541 4650"}, {"type": "PAN", "value": "SARHG8012T"}, {"type": "PHONE_IN", "value": "+91 6102859406"}, {"type": "EMAIL", "value": "kiran.p@yahoo.co.in"}, {"type": "UPI", "value": "anil_m@paytm"}]}
+{"id": "pii40", "text": "KYC update: name Sunita Rao, Aadhaar 8636 3228 0888, PAN MIZCH0048P, mobile +91 9452912808, email a.sharma@example.org, UPI 9876501234@axl.", "entities": [{"type": "AADHAAR", "value": "8636 3228 0888"}, {"type": "PAN", "value": "MIZCH0048P"}, {"type": "PHONE_IN", "value": "+91 9452912808"}, {"type": "EMAIL", "value": "a.sharma@example.org"}, {"type": "UPI", "value": "9876501234@axl"}]}
+{"id": "pii41", "text": "KYC update: name Sunita Rao, Aadhaar 7003 7038 2653, PAN ZHRHK3557U, mobile +91 9879432627, email meera.iyer@example.org, UPI neha.s99@ibl.", "entities": [{"type": "AADHAAR", "value": "7003 7038 2653"}, {"type": "PAN", "value": "ZHRHK3557U"}, {"type": "PHONE_IN", "value": "+91 9879432627"}, {"type": "EMAIL", "value": "meera.iyer@example.org"}, {"type": "UPI", "value": "neha.s99@ibl"}]}
+{"id": "pii42", "text": "KYC update: name Sunita Rao, Aadhaar 8021 4584 2102, PAN RGWTJ9066R, mobile +91 7811265844, email meera.iyer@yahoo.co.in, UPI priya123@ybl.", "entities": [{"type": "AADHAAR", "value": "8021 4584 2102"}, {"type": "PAN", "value": "RGWTJ9066R"}, {"type": "PHONE_IN", "value": "+91 7811265844"}, {"type": "EMAIL", "value": "meera.iyer@yahoo.co.in"}, {"type": "UPI", "value": "priya123@ybl"}]}
+{"id": "pii43", "text": "KYC update: name Sunita Rao, Aadhaar 6845 2630 9767, PAN LZYTF8025R, mobile +91 7201805154, email rahul_dev@yahoo.co.in, UPI neha.s99@axl.", "entities": [{"type": "AADHAAR", "value": "6845 2630 9767"}, {"type": "PAN", "value": "LZYTF8025R"}, {"type": "PHONE_IN", "value": "+91 7201805154"}, {"type": "EMAIL", "value": "rahul_dev@yahoo.co.in"}, {"type": "UPI", "value": "neha.s99@axl"}]}
+{"id": "pii44", "text": "Chargeback on 4321 5711 6494 1571; refund to account at IFSC UTIB0H97PW3.", "entities": [{"type": "CARD", "value": "4321 5711 6494 1571"}, {"type": "IFSC", "value": "UTIB0H97PW3"}]}
+{"id": "pii45", "text": "Chargeback on 4951 1174 4325 6881; refund to account at IFSC ICIC0U5ZULM.", "entities": [{"type": "CARD", "value": "4951 1174 4325 6881"}, {"type": "IFSC", "value": "ICIC0U5ZULM"}]}
+{"id": "pii46", "text": "Chargeback on 4735 5696 3279 2642; refund to account at IFSC ICIC0HUR2QJ.", "entities": [{"type": "CARD", "value": "4735 5696 3279 2642"}, {"type": "IFSC", "value": "ICIC0HUR2QJ"}]}
+{"id": "pii47", "text": "Mera aadhaar 6352 8144 9766 hai aur number 9085651788 pe call karo.", "entities": [{"type": "AADHAAR", "value": "6352 8144 9766"}, {"type": "PHONE_IN", "value": "9085651788"}]}
+{"id": "pii48", "text": "Order id 5655 0620 4842 is delayed.", "entities": []}
+{"id": "pii49", "text": "Reference number 4599677500314503 was generated.", "entities": []}
+{"id": "pii50", "text": "The invoice total is Rs 1,25,000 for 12 units.", "entities": []}
+{"id": "pii51", "text": "Meeting on 2026-12-18 at 10:30 in room 4.", "entities": []}
+{"id": "pii52", "text": "Our PANCAKE recipe needs 200 grams of flour.", "entities": []}
+{"id": "pii53", "text": "Ticket 123456789012 is closed.", "entities": []}
+{"id": "pii54", "text": "Use the endpoint at api.example.com/v1/status for health checks.", "entities": []}
+{"id": "pii55", "text": "Version 4.11.1 fixed the bug in build 20261218.", "entities": []}
+{"id": "pii56", "text": "Call 1800 123 4567 for the toll free helpline.", "entities": []}
+{"id": "pii57", "text": "Batch id 9849 5183 8012 processed at 5pm.", "entities": []}
+{"id": "pii58", "text": "aadhaar no. 7373.9241.9688 pls update", "entities": [{"type": "AADHAAR", "value": "7373.9241.9688"}], "hard": true}
+{"id": "pii59", "text": "my pan is vsrcd0460f", "entities": [{"type": "PAN", "value": "vsrcd0460f"}], "hard": true}
+{"id": "pii60", "text": "write to meera dot iyer at gmail dot com", "entities": [{"type": "EMAIL", "value": "meera dot iyer at gmail dot com"}], "hard": true}
+{"id": "pii61", "text": "(+91) 775-555-9747 is my whatsapp", "entities": [{"type": "PHONE_IN", "value": "775-555-9747"}], "hard": true}
+{"id": "pii62", "text": "UPI ID: ANIL_M@YBL", "entities": [{"type": "UPI", "value": "ANIL_M@YBL"}], "hard": true}
+{"id": "pii63", "text": "card 4072 075473 548649 declined", "entities": [{"type": "CARD", "value": "4072 075473 548649"}], "hard": true}
+{"id": "pii64", "text": "mob:7906188479", "entities": [{"type": "PHONE_IN", "value": "7906188479"}], "hard": true}
+{"id": "pii65", "text": "UID-3889 5755 5217", "entities": [{"type": "AADHAAR", "value": "3889 5755 5217"}], "hard": true}

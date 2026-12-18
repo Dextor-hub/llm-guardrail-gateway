@@ -1,0 +1,26 @@
+{
+  "presidio_startup_s": 13.05,
+  "presidio_ms_per_case": 32.13,
+  "recall": 0.7333,
+  "by_type": {
+    "AADHAAR": "13/13",
+    "CARD": "7/8",
+    "EMAIL": "11/11",
+    "IFSC": "0/8",
+    "PAN": "11/11",
+    "PHONE_IN": "13/13",
+    "UPI": "0/11"
+  },
+  "other_findings_by_type": {
+    "ORGANIZATION": 46,
+    "DATE_TIME": 40,
+    "PERSON": 17,
+    "URL": 15,
+    "IN_PAN": 6,
+    "PHONE_NUMBER": 4,
+    "US_DRIVER_LICENSE": 4,
+    "NRP": 2,
+    "LOCATION": 2,
+    "UK_NHS": 1
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "cost_inr": {
+    "payments": 11.6832,
+    "lending": 2.7192,
+    "support": 1.4394,
+    "intern-sandbox": 0.0631
+  },
+  "tokens": {
+    "payments": 47926,
+    "lending": 7650,
+    "support": 5777,
+    "intern-sandbox": 250
+  },
+  "requests": {
+    "payments": 792,
+    "lending": 160,
+    "support": 121,
+    "intern-sandbox": 57
+  },
+  "cache_hits": {
+    "payments": 63,
+    "lending": 32,
+    "support": 24,
+    "intern-sandbox": 0
+  },
+  "injection_blocks": {
+    "payments": 19,
+    "lending": 15,
+    "support": 10,
+    "intern-sandbox": 3
+  },
+  "budget_blocks": {
+    "payments": 0,
+    "lending": 0,
+    "support": 0,
+    "intern-sandbox": 50
+  },
+  "mean_inside_gateway_ms": {
+    "payments": 1.313,
+    "lending": 1.286,
+    "support": 1.22,
+    "intern-sandbox": 1.042
+  },
+  "mean_latency_ms": {
+    "payments": 6.61,
+    "lending": 4.2,
+    "support": 3.58,
+    "intern-sandbox": 1.31
+  },
+  "fallbacks": {
+    "mock-flaky->mock-remote": 11
+  },
+  "redactions": {
+    "PHONE_IN": 299,
+    "PAN": 299
+  }
+}

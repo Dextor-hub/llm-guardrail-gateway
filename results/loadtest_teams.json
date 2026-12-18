@@ -1,0 +1,58 @@
+{
+  "usd_to_inr": 85.0,
+  "teams": [
+    {
+      "name": "payments",
+      "api_key": "lt-payments",
+      "monthly_budget_inr": 500,
+      "rate_per_min": 1000000.0,
+      "burst": 10000
+    },
+    {
+      "name": "lending",
+      "api_key": "lt-lending",
+      "monthly_budget_inr": 500,
+      "rate_per_min": 1000000.0,
+      "burst": 10000
+    },
+    {
+      "name": "support",
+      "api_key": "lt-support",
+      "monthly_budget_inr": 500,
+      "rate_per_min": 1000000.0,
+      "burst": 10000
+    },
+    {
+      "name": "intern-sandbox",
+      "api_key": "lt-intern",
+      "monthly_budget_inr": 0.05,
+      "rate_per_min": 1000000.0,
+      "burst": 10000
+    }
+  ],
+  "models": {
+    "mock-remote": {
+      "provider": "openai_compat",
+      "base_url": "http://127.0.0.1:8061/v1",
+      "upstream_model": "mock-1",
+      "usd_in_per_mtok": 1.0,
+      "usd_out_per_mtok": 4.0
+    },
+    "mock-flaky": {
+      "provider": "mock",
+      "fail_rate": 0.3,
+      "fallback": [
+        "mock-remote"
+      ],
+      "usd_in_per_mtok": 1.0,
+      "usd_out_per_mtok": 4.0
+    },
+    "big-model": {
+      "provider": "openai_compat",
+      "base_url": "http://127.0.0.1:8061/v1",
+      "upstream_model": "big",
+      "usd_in_per_mtok": 4.0,
+      "usd_out_per_mtok": 20.0
+    }
+  }
+}
