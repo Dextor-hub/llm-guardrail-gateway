@@ -1,0 +1,31 @@
+# Not tested: Docker is not installed on the machine this was built on.
+# The same images and config are standard, but treat this as a starting point.
+services:
+  gateway:
+    build: .
+    ports: ["8060:8060"]
+    environment:
+      REDIS_URL: redis://redis:6379/0
+      # ANTHROPIC_API_KEY: set this to enable the claude-opus-5-5 route
+      # OPENAI_COMPAT_BASE_URL: http://host.docker.internal:11434/v1  # e.g. Ollama
+      # OPENAI_COMPAT_MODEL: llama3.2
+    depends_on: [redis]
+  redis:
+    image: redis:7-alpine
+    ports: ["6379:6379"]
+  prometheus:
+    image: prom/prometheus:latest
+    volumes:
+      - ./deploy/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+    ports: ["9090:9090"]
+    depends_on: [gateway]
+  grafana:
+    image: grafana/grafana:latest
+    environment:
+      GF_AUTH_ANONYMOUS_ENABLED: "true"
+      GF_AUTH_ANONYMOUS_ORG_ROLE: Viewer
+    volumes:
+      - ./deploy/grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./deploy/grafana/dashboards:/var/lib/grafana/dashboards:ro
+    ports: ["3000:3000"]
+    depends_on: [prometheus]
